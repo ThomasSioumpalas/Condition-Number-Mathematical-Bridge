@@ -1,0 +1,23 @@
+# The Condition Number as Mathematical Bridge
+# Thomas Sioumpalas — International Hellenic University — 2025
+# Requirements for: condition_number_mathematical_bridge.ipynb
+#
+# Install with: pip install -r requirements.txt
+# Python version: 3.9+
+#
+# Note: google-colab is pre-installed in Google Colab
+# and does not need to be installed manually.
+
+# Core scientific computing
+numpy>=1.26.4
+pandas>=2.2.2
+scipy>=1.13.1
+
+# Machine learning
+scikit-learn>=1.5.0
+
+# Visualisation
+matplotlib>=3.8.4
+
+# Dataset download from Kaggle
+kagglehub>=0.3.0
